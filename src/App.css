@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "blacindy";
+  src: url("/Fonts/Blacindy\ DEMO\ VERSION.ttf") format(truetype);
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "song";
+  src: url("/Fonts/Please\ write\ me\ a\ song.ttf") format(truetype);
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "fashion";
+  src: url("/Fonts/Fashion\ Country.otf") format(opentype);
+  font-display: swap;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "blacindy", Arial, Helvetica, sans-serif;
+}
+
+p,
+a,
+span,
+ul,
+li,
+ol,
+button,
+input,
+textarea,
+strong {
+  font-family: "song", "Courier New", Courier, monospace;
+}
+
+body{
+  overflow-x: hidden !important;
+  background-color: whitesmoke;
+}
+
+.fashion-font {
+  font-family: 'fashion', system-ui;
+}
